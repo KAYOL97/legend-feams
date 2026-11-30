@@ -161,19 +161,13 @@ footer .ftop .social{margin-left:0 !important;flex:0 0 auto !important;}
 </head>
 <body>
 
-<header>
-<div class="wrap nav">
-<a href="#" style="display:flex;align-items:center;gap:10px"><div class="ph logo" data-img="logo.png" data-size="300x80 logo"></div></a>
-<button class="burger" id="burger" aria-label="Toggle menu">☰</button>
 <ul class="menu" id="menu">
 <li><a href="#products">Products</a>
-<ul class="drop"><li><a href="#devices">All GPS devices</a></ul></li>
+<ul class="drop"><li><a href="#devices">All GPS devices</a></li></ul></li>
 <li><a href="#usecases">Use cases</a>
 <ul class="drop"><li><a href="#usecases">Logistics &amp; fleets</a></li><li><a href="#usecases">Ride &amp; delivery</a></li><li><a href="#usecases">Personal vehicles</a></li><li><a href="#usecases">Public transport</a></li></ul></li>
-<li><a href="#support">Support</a>
-<ul class="drop"><li><a href="#support">Technical hotline</a></li><li><a href="#support">Knowledge base</a></li><li><a href="#support">Partner help desk</a></li></ul></li>
-<li><a href="#About">About Us</a>
 <ul class="drop"><li><a href="#vision">Our Vision</a></li><li><a href="#mission">Our Mission</a></li><li><a href="#partners">Our Partners</a></li></ul></li>
+</ul>
 <a href="#contact" class="btn primary">Contact us</a>
 </div>
 </header>
@@ -292,6 +286,8 @@ footer .ftop .social{margin-left:0 !important;flex:0 0 auto !important;}
   </div>
 </div>
 
+</div></section>  
+
 <!-- 9. FOOTER -->
 <footer id="footer"><div class="wrap">
 <div class="ftop">
@@ -339,11 +335,7 @@ holders(dg);
 const dt=document.querySelectorAll('#dtabs .tab');
 dt.forEach(t=>t.onclick=()=>{dt.forEach(x=>x.classList.remove('active'));t.classList.add('active');draw(t.dataset.f)});
 draw('all');
-// News
-const posts=[{d:'Oct 2026',t:'New compact GPS tracker for motorbikes'},{d:'Sep 2026',t:'How fleet tracking cuts fuel costs'},{d:'Aug 2026',t:'Feams Track app update: faster alerts'}];
-const ng=document.getElementById('newsGrid');
-ng.innerHTML=posts.map((p,i)=>`<a class="post" href="#"><div class="ph" data-img="images/news-${i+1}.jpg" data-size="980x551"></div><div class="t"><small>${p.d}</small><h4>${p.t}</h4></div></a>`).join('');
-holders(ng);
+
 document.getElementById('quote').onsubmit=e=>{e.preventDefault();document.getElementById('ok').style.display='block';e.target.reset()};
 </script>
 </body>
